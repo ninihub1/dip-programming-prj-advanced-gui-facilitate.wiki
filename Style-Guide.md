@@ -1,7 +1,7 @@
 # Introduction
 This style guide aims to provide guidelines for writing and organizing code within our project.
 
-### Directory Structure
+## Directory Structure
 
 #### Python Files
 
@@ -53,7 +53,7 @@ project
 * Avoid inline JavaScript in Jinja2 templates when possible; use separate files in the app/static/js directory.
 
 ## Unit Testing
-All new features must be accompanied by corresponding unit tests. Tests should be written using the pytest module. Aim for a high code coverage percentage to ensure robustness. Create new unit test files if you created a new python file when developing your feature, otherwise write your tests in the test file where you developed your code. Test files should be placed in the tests directory and follow the naming convention: test_module_name.py
+All new features must be accompanied by corresponding unit tests. Tests should be written using the `pytest` module. Aim for a high code coverage percentage to ensure robustness. Create new unit test files if you created a new python file when developing your feature, otherwise write your tests in the test file where you developed your code. Test files should be placed in the tests directory and follow the naming convention: `test_module_name.py`
 
 ## Commit Messages
 * Commit messages MUST provide a clear and concise description of the changes made.
